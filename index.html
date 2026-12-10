@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JuegoXD - ¡Vamos a jugar!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="pagina">
+        <aside class="barra-lateral">
+            <a class="logo" href="#inicio"><span class="logo-icon">🎮</span><span class="brand-name">Juego<span>XD</span>.</span></span></a>
+
+            <nav aria-label="Navegación principal">
+                <h2>Descubre</h2>
+                <a class="enlace activo" href="#inicio">⌂ <span>Inicio</span></a>
+                <a class="enlace" href="#populares">♨ <span>Más populares</span></a>
+                <a class="enlace" href="#favoritos">♡ <span>Mis favoritos</span></a>
+                <a class="enlace" href="#recientes">◷ <span>Jugados recientemente</span></a>
+
+                <h2 class="titulo-categorias">Categorías</h2>
+                <a class="enlace" href="#accion">ϟ <span>Acción</span></a>
+                <a class="enlace" href="#aventura">◉ <span>Aventura</span></a>
+                <a class="enlace" href="#puzzle">✿ <span>Puzzle</span></a>
+                <a class="enlace" href="#carreras">⚑ <span>Carreras</span></a>
+            </nav>
+        </aside>
+
+        <div class="contenido">
+            <header class="barra-superior">
+                <p>¡Hola! ¿Listo para jugar? <span>★</span></p>
+                <div class="acciones">
+                    <label class="buscador">
+                        <span>⌕</span>
+                        <input type="search" placeholder="Busca tu próximo juego..." aria-label="Buscar juegos">
+                    </label>
+                    <a class="corazon" href="#favoritos" aria-label="Ver mis favoritos">♡</a>
+                </div>
+            </header>
+
+            <main id="inicio">
+                <section class="intro">
+                    <p class="etiqueta">¡Bienvenido a mi página!</p>
+                    <h1>¿A qué jugamos hoy?<span>!</span></h1>
+                    <p class="subtitulo">Escoge un juego y pásalo genial 😎</p>
+                </section>
+
+                <section class="juego-destacado" id="populares">
+                    <div class="texto-juego">
+                        <p class="insignia">🔥 &nbsp; ¡EL JUEGAZO!</p>
+                        <h2>¡Gira y gana!</h2>
+                        <p>Prueba Hextris y dale vueltas a los bloques.<br>A ver cuánto aguantas 😜</p>
+                        <a class="boton" href="https://hextris.github.io" target="_blank">▶ ¡A jugar! (este se tiene que descargar)</a>
+                    </div>
+                    <div class="hexagonos" aria-hidden="true">
+                        <div class="hex hex-uno"><div class="hex hex-dos"><div class="hex hex-tres"><div class="hex hex-cuatro"></div></div></div></div>
+                    </div>
+                    <span class="brillo">✦</span>
+                </section>
+
+                <section class="lista-juegos" id="juegos">
+                    <div class="titulo-lista">
+                        <div>
+                            <p class="etiqueta">¡Hay más juegos!</p>
+                            <h2>Escoge tu favorito</h2>
+                        </div>
+                        <a href="#juegos">Ver todos →</a>
+                    </div>
+                    <div class="tarjetas">
+                        <article class="tarjeta" id="accion">
+                            <div class="dibujo dibujo-uno" onclick="location.href='https://scratch.mit.edu/projects/1447256975/fullscreen/'">🚀</div>
+                            <p class="tipo" onclick="location.href='https://scratch.mit.edu/projects/1447256975/fullscreen/'">🚀 ACCIÓN</p>
+                            <h3>Viaje espacial</h3>
+                            <p>¡Cuidado con los meteoritos! Y destruye todas las estrellas con [espacio]!</p>
+                        </article>
+                        <article class="tarjeta" id="puzzle">
+                            <div class="dibujo dibujo-dos" onclick="location.href='https://scratch.mit.edu/projects/525069634/fullscreen/'">🧩</div>
+                            <p class="tipo" onclick="location.href='https://scratch.mit.edu/projects/525069634/fullscreen/'">🧩 PUZZLE</p>
+                            <h3>Bloques locos</h3>
+                            <p>Junta las piezas. ¡Tú puedes!</p>
+                        </article>
+                        <article class="tarjeta" id="carreras">
+                            <div class="dibujo dibujo-tres" onclick="location.href='ups.html'">🏎️</div>
+                            <p class="tipo" onclick="location.href='ups.html'">🏁 CARRERAS</p>
+                            <h3>Mini carreras</h3>
+                            <p>¡Corre súper rápido!</p>
+                        </article>
+                    </div>
+                </section>
+                <div id="favoritos"></div>
+                <div id="recientes"></div>
+                <div id="aventura"></div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

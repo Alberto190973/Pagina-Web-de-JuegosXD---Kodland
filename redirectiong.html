@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Ups! Algo salió mal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-error">
+    <main class="error-card">
+        <a class="logo error-logo" href="index.html">
+            <span class="logo-icon">🎮</span>
+            <span class="brand-name">Juego<span>XD</span>.</span>
+        </a>
+
+        <div class="error-dibujo" aria-hidden="true">😵‍💫</div>
+        <p class="error-etiqueta">¡OH, SI!</p>
+        <h1>¡Uyy! Algo salió bien<span>...</span></h1>
+        <p class="error-mensaje">Uyy, algo salió bien.<br>te redirecionamos a pagine!</p>
+
+        <a class="boton error-boton" href="index.html">🏠 Volver al inicio</a>
+        <script>
+            setTimeout(function() {
+                window.location.href = "index.html";
+            }, 3000);
+        </script>
+        <p class="error-pie">Redireccioneando ✨</p>
+    </main>
+</body>
+</html>
